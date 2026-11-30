@@ -1,0 +1,47 @@
+{
+  "data": "2026-11-30",
+  "itens": [
+    {
+      "fonte": {
+        "nome": "Reforma Tributária (portal)",
+        "url": "https://www.reformatributaria.com/iva/relator-espera-votar-cbs-ate-9-de-dezembro-e-defende-medicao-trimestral-do-hiato-de-conformidade/"
+      },
+      "status": "Imprensa",
+      "tema": "Alíquotas",
+      "texto": "Eduardo Braga disse em 26/11 que pretende votar a resolução até 9/12 e defende que ela preveja medir o hiato de conformidade a cada trimestre. A data não foi confirmada pelo Senado. O prazo de 15/12 pode ser estendido até 22/12, segundo a mesma fonte.",
+      "titulo": "Relator espera votar a CBS até 9/12"
+    },
+    {
+      "fonte": {
+        "nome": "Mix Vale",
+        "url": "https://www.mixvale.com.br/2026/11/24/cbs-de-113-cae-pede-explicacoes-ao-tcu-antes-de-prazo-no-senado/"
+      },
+      "status": "Imprensa",
+      "tema": "Alíquotas",
+      "texto": "O pedido de detalhamento dos estudos ao TCU e à Fazenda foi aprovado em 18/11. O relatório do TCU usou estimativa de 15,9% para o hiato de conformidade, um dos fatores que elevam a alíquota.",
+      "titulo": "CAE pede ao TCU o detalhamento do cálculo"
+    },
+    {
+      "fonte": {
+        "nome": "Metrópoles",
+        "url": "https://www.metropoles.com/brasil/congresso-deve-instalar-comissao-da-mp-do-imposto-seletivo-na-terca-feira"
+      },
+      "status": "Imprensa",
+      "tema": "Imposto Seletivo",
+      "texto": "O relator será o deputado Reginaldo Lopes (PT-MG) e a presidência ficará com a senadora Eliziane Gama (PT-MA). A MP precisa virar lei até 31/12 para valer em 2027.",
+      "titulo": "Comissão da MP 1.399 deve ser instalada em 1/12"
+    },
+    {
+      "fonte": {
+        "nome": "Receita Federal",
+        "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/receita-federal-e-cgibs-discutem-ampliacao-do-prazo-de-opcao-pelo-regime-especifico-da-cbs-e-do-ibs-para-as-cooperativas-ate-30-de-novembro"
+      },
+      "status": "A confirmar",
+      "tema": "Regulamentação",
+      "texto": "Não encontramos o ato que formaliza a ampliação da opção pelo regime específico até 30/11.",
+      "titulo": "Cooperativas: prazo de 30/11 chega sem norma localizada"
+    }
+  ],
+  "resumo": "Eduardo Braga espera votar a alíquota da CBS até 9/12 e quer medir o hiato de conformidade a cada trimestre. A comissão mista da MP do Imposto Seletivo deve ser instalada em 1/12, a um mês do prazo de 31/12.",
+  "titulo": "Relator mira votar a CBS até 9/12, e comissão do Seletivo deve ser instalada"
+}

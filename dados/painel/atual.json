@@ -1,9 +1,9 @@
 {
-  "atualizadoEm": "2026-11-23",
+  "atualizadoEm": "2026-11-30",
   "indicadores": [
     {
       "rotulo": "CBS: alíquota de referência 2027",
-      "situacao": "Defendida pelo ministro na CAE em 17/11; o Senado decide até 15/12/2026",
+      "situacao": "Relator espera votar até 9/12; o Senado decide até 15/12/2026",
       "valor": "11,3%"
     },
     {
@@ -22,5 +22,5 @@
       "valor": "02/08/2027"
     }
   ],
-  "proximaExecucao": "2026-11-30"
+  "proximaExecucao": "2026-12-07"
 }
