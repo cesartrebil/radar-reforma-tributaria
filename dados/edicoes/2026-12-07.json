@@ -1,0 +1,37 @@
+{
+  "data": "2026-12-07",
+  "itens": [
+    {
+      "fonte": {
+        "nome": "CBIC",
+        "url": "https://cbic.org.br/reforma-tributaria-definicao-da-aliquota-da-cbs-entra-na-pauta-do-senado/"
+      },
+      "status": "Imprensa",
+      "tema": "Alíquotas",
+      "texto": "A Comissão de Assuntos Econômicos incluiu a matéria na pauta de 8/12, às 10h. O relator, Eduardo Braga, espera concluir a votação até 9/12; depois o texto vai ao Plenário. Sem decisão até o prazo legal (15/12), vale o valor calculado pelo TCU (11,3%).",
+      "titulo": "CAE pauta a alíquota da CBS para terça, 8/12"
+    },
+    {
+      "fonte": {
+        "nome": "Agência Câmara",
+        "url": "https://www.camara.leg.br/noticias/1325213-congresso-instala-comissao-para-analisar-regras-do-imposto-seletivo-para-2027"
+      },
+      "status": "Oficial",
+      "tema": "Imposto Seletivo",
+      "texto": "A comissão foi instalada em 2/12. A presidente é a senadora Eliziane Gama (PSD-MA) e o relator, o deputado Reginaldo Lopes (PT-MG). A MP precisa virar lei até 31/12 para o Seletivo ser cobrado a partir de 2/2/2027.",
+      "titulo": "Instalada a comissão mista da MP 1.399"
+    },
+    {
+      "fonte": {
+        "nome": "Reforma Tributária (portal)",
+        "url": "https://www.reformatributaria.com/iva/cooperativas-fisco-prorroga-ate-15-de-dezembro-prazo-para-adesao-ao-regime-especifico-de-ibs-cbs/"
+      },
+      "status": "Imprensa",
+      "tema": "Regulamentação",
+      "texto": "Receita Federal e Comitê Gestor do IBS prorrogaram, em razão de decisão judicial, o prazo para as cooperativas optarem pelo regime específico do IBS e da CBS. A data de 30/11 que aparece no sistema deve ser desconsiderada.",
+      "titulo": "Cooperativas: opção pelo regime específico vai até 15/12"
+    }
+  ],
+  "resumo": "A CAE pautou para 8/12 a matéria que define a alíquota de referência da CBS de 2027; o relator quer concluir até 9/12. A comissão mista da MP 1.399 foi instalada em 2/12. O prazo de opção das cooperativas foi prorrogado para 15/12.",
+  "titulo": "CBS vai à CAE em 8/12, e comissão do Seletivo é instalada"
+}
