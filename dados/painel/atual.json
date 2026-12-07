@@ -1,9 +1,9 @@
 {
-  "atualizadoEm": "2026-11-30",
+  "atualizadoEm": "2026-12-07",
   "indicadores": [
     {
       "rotulo": "CBS: alíquota de referência 2027",
-      "situacao": "Relator espera votar até 9/12; o Senado decide até 15/12/2026",
+      "situacao": "CAE analisa em 8/12; o Senado decide até 15/12/2026",
       "valor": "11,3%"
     },
     {
@@ -13,7 +13,7 @@
     },
     {
       "rotulo": "Imposto Seletivo: início dos efeitos",
-      "situacao": "MP 1.399/2026; precisa virar lei até 31/12/2026",
+      "situacao": "Comissão mista instalada em 2/12; precisa virar lei até 31/12/2026",
       "valor": "02/02/2027"
     },
     {
@@ -22,5 +22,5 @@
       "valor": "02/08/2027"
     }
   ],
-  "proximaExecucao": "2026-12-07"
+  "proximaExecucao": "2026-12-14"
 }
