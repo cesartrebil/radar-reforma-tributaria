@@ -1,10 +1,10 @@
 {
-  "atualizadoEm": "2026-12-07",
+  "atualizadoEm": "2026-12-10",
   "indicadores": [
     {
       "rotulo": "CBS: alíquota de referência 2027",
-      "situacao": "CAE analisa em 8/12; o Senado decide até 15/12/2026",
-      "valor": "11,3%"
+      "situacao": "Aprovada pelo Senado em 9/12/2026 (o TCU calculou 11,3%)",
+      "valor": "10,5%"
     },
     {
       "rotulo": "IBS de teste (2027 e 2028)",
