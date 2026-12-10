@@ -1,0 +1,27 @@
+{
+  "data": "2026-12-10",
+  "itens": [
+    {
+      "fonte": {
+        "nome": "Rádio Senado",
+        "url": "https://www12.senado.leg.br/radio/1/noticia/2026/12/09/plenario-aprova-cbs-de-10-5-a-partir-de-2027"
+      },
+      "status": "Oficial",
+      "tema": "Alíquotas",
+      "texto": "O texto do relator Eduardo Braga (MDB-AM) passou pela CAE e pelo Plenário no mesmo dia, 9/12. O percentual é 0,8 ponto abaixo dos 11,3% do TCU. A cobrança efetiva de cada operação depende das regras do produto ou serviço (reduções, regimes específicos e créditos).",
+      "titulo": "CBS de referência para 2027 fica em 10,5%"
+    },
+    {
+      "fonte": {
+        "nome": "Rádio Senado",
+        "url": "https://www12.senado.leg.br/radio/1/noticia/2026/12/09/plenario-aprova-cbs-de-10-5-a-partir-de-2027"
+      },
+      "status": "Oficial",
+      "tema": "Alíquotas",
+      "texto": "Nas compras feitas por órgãos públicos, o redutor sobre a CBS será de 39,7%, e não os 44,2% calculados pelo TCU.",
+      "titulo": "Compras públicas terão redutor de 39,7%"
+    }
+  ],
+  "resumo": "Em 9/12, a CAE (de manhã) e o Plenário do Senado aprovaram a alíquota de referência da CBS de 10,5% para 2027, abaixo dos 11,3% calculados pelo TCU. O prazo de 15/12 foi cumprido.",
+  "titulo": "Senado aprova CBS de 10,5% para 2027"
+}
