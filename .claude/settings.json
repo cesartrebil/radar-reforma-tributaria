@@ -1,0 +1,25 @@
+{
+  "extraKnownMarketplaces": {
+    "equipe-especialistas": {
+      "source": {
+        "source": "github",
+        "repo": "cesartrebil/pastaclaude"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "equipe-especialistas@equipe-especialistas": true
+  },
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '[Pasta Claude] Use a equipe: comece pela skill mapa-de-skills (plugin equipe-especialistas). Se ela nao estiver disponivel, anexe ou clone cesartrebil/pastaclaude e leia equipe-especialistas/skills/mapa-de-skills/SKILL.md antes de responder. Termine com Equipe acionada e Skills usadas.'"
+          }
+        ]
+      }
+    ]
+  }
+}
