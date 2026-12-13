@@ -21,9 +21,13 @@
 - Responda em português do Brasil.
 
 ## Se a equipe não estiver carregada nesta sessão
-Se a skill `mapa-de-skills` não estiver disponível, **antes de responder**: anexe o repositório
-`cesartrebil/pastaclaude` à sessão (só leitura) ou clone-o numa pasta temporária, leia
-`equipe-especialistas/skills/mapa-de-skills/SKILL.md` e siga o fluxo, abrindo as skills de
+Se a skill `mapa-de-skills` não estiver disponível, **antes de responder** traga o repositório
+`cesartrebil/pastaclaude`:
+- **Na nuvem:** chame a ferramenta `add_repo` (owner `cesartrebil`, repo `pastaclaude`, acesso de leitura) e rode
+  o comando de clone que ela devolver. Um `git clone` direto falha: o repositório é privado.
+- **No computador:** use o clone que já existe ou clone-o numa pasta temporária.
+
+Depois leia `equipe-especialistas/skills/mapa-de-skills/SKILL.md` e siga o fluxo, abrindo as skills de
 `equipe-especialistas/skills/` e a busca `equipe-especialistas/skills/mapa-de-skills/scripts/buscar.py`.
 Diga ao usuário que a equipe veio pelo plano B.
 <!-- PASTA-CLAUDE:FIM -->
