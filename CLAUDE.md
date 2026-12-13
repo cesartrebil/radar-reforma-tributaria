@@ -1,0 +1,28 @@
+<!-- PASTA-CLAUDE:INICIO (gerado por pastaclaude/config/ligar-repositorio.sh; não edite entre as marcas) -->
+# Pasta Claude: regras para todos os projetos
+
+- Em **todo** pedido de trabalho, pesquisa, análise, cálculo, documento ou decisão, comece pela skill
+  **mapa-de-skills** (plugin `equipe-especialistas`): ela identifica as áreas envolvidas, acha as skills e
+  encadeia o fluxo.
+- Combine várias skills quando o tema tocar mais de uma área e passe o resultado de uma para a outra;
+  não refaça cálculos que outra skill já fez.
+- Prefira as skills brasileiras (custos-br, compras-br, logistica-br, vendas-br, jornada-ec141-6x1,
+  contabilidade-cpc-br) para regras locais; use as demais para método e profundidade.
+- Quando uma skill marcar [VERIFICAR] ou citar uma norma, use a **leis-brasil** para trazer o texto do
+  dispositivo e o link da fonte oficial.
+- Apresente quem trabalhou pelos **nomes dos agentes** do organograma (Helena, Rafael, Beatriz, Tiago, Marina,
+  Otávio, Lúcia, Henrique, Carolina, Paulo, Renata, Diego, Camila, André, Júlia, Fernanda, Eduardo, Sofia, Lucas,
+  Patrícia, Gabriel, Isabela, Maestro e Otto; a especialidade de cada um está na mapa-de-skills).
+- Termine com "Equipe acionada:" (nome · área), "Skills usadas:" com a cadeia percorrida e, se houver,
+  "Úteis, não instaladas:".
+- Depois de cada pedido, se houver ferramenta para publicar páginas (Artifact), registre a consulta no
+  organograma publicado (https://claude.ai/artifact/Qd48mowU8A2kqprJGvzU2D, linha `// CONSULTA-ATUAL`) e
+  republique-o no mesmo link. Nunca faça commit dessa linha no repositório `cesartrebil/pastaclaude`.
+- Responda em português do Brasil.
+## Se a equipe não carregar nesta sessão
+Se a skill `mapa-de-skills` não estiver disponível (o plugin não carregou), **antes de responder**: anexe o
+repositório `cesartrebil/pastaclaude` à sessão (só leitura) ou clone-o numa pasta temporária, leia
+`equipe-especialistas/skills/mapa-de-skills/SKILL.md` e siga o fluxo, abrindo as skills de
+`equipe-especialistas/skills/` e usando a busca `equipe-especialistas/skills/mapa-de-skills/scripts/buscar.py`.
+Diga ao usuário que a equipe veio pelo plano B.
+<!-- PASTA-CLAUDE:FIM -->
