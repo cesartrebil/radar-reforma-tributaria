@@ -16,7 +16,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "[ -f ~/.claude/pasta-claude-lembrete.txt ] || grep -qs equipe-especialistas ~/.claude/plugins/installed_plugins.json || echo '[Pasta Claude] Use a equipe: comece pela skill mapa-de-skills. Se ela nao estiver disponivel, anexe ou clone cesartrebil/pastaclaude e leia equipe-especialistas/skills/mapa-de-skills/SKILL.md. Termine com Equipe acionada e Skills usadas.'"
+            "command": "[ -f ~/.claude/pasta-claude-lembrete.txt ] || grep -qs equipe-especialistas ~/.claude/plugins/installed_plugins.json || echo '[Pasta Claude] Use a equipe: comece pela skill mapa-de-skills. Se ela nao estiver disponivel: na nuvem chame add_repo (cesartrebil/pastaclaude, leitura) e rode o clone que ela devolver; git clone direto falha (repo privado). Leia equipe-especialistas/skills/mapa-de-skills/SKILL.md. Termine com Equipe acionada e Skills usadas.'"
           }
         ]
       }
