@@ -19,10 +19,11 @@
   organograma publicado (https://claude.ai/artifact/Qd48mowU8A2kqprJGvzU2D, linha `// CONSULTA-ATUAL`) e
   republique-o no mesmo link. Nunca faça commit dessa linha no repositório `cesartrebil/pastaclaude`.
 - Responda em português do Brasil.
-## Se a equipe não carregar nesta sessão
-Se a skill `mapa-de-skills` não estiver disponível (o plugin não carregou), **antes de responder**: anexe o
-repositório `cesartrebil/pastaclaude` à sessão (só leitura) ou clone-o numa pasta temporária, leia
+
+## Se a equipe não estiver carregada nesta sessão
+Se a skill `mapa-de-skills` não estiver disponível, **antes de responder**: anexe o repositório
+`cesartrebil/pastaclaude` à sessão (só leitura) ou clone-o numa pasta temporária, leia
 `equipe-especialistas/skills/mapa-de-skills/SKILL.md` e siga o fluxo, abrindo as skills de
-`equipe-especialistas/skills/` e usando a busca `equipe-especialistas/skills/mapa-de-skills/scripts/buscar.py`.
+`equipe-especialistas/skills/` e a busca `equipe-especialistas/skills/mapa-de-skills/scripts/buscar.py`.
 Diga ao usuário que a equipe veio pelo plano B.
 <!-- PASTA-CLAUDE:FIM -->

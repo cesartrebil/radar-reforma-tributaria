@@ -16,7 +16,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "echo '[Pasta Claude] Use a equipe: comece pela skill mapa-de-skills (plugin equipe-especialistas). Se ela nao estiver disponivel, anexe ou clone cesartrebil/pastaclaude e leia equipe-especialistas/skills/mapa-de-skills/SKILL.md antes de responder. Termine com Equipe acionada e Skills usadas.'"
+            "command": "echo '[Pasta Claude] Use a equipe: comece pela skill mapa-de-skills. Se ela nao estiver disponivel, anexe ou clone cesartrebil/pastaclaude e leia equipe-especialistas/skills/mapa-de-skills/SKILL.md. Termine com Equipe acionada e Skills usadas.'"
           }
         ]
       }
