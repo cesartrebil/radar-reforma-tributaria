@@ -20,6 +20,11 @@
   republique-o no mesmo link. Nunca faça commit dessa linha no repositório `cesartrebil/pastaclaude`.
 - Responda em português do Brasil.
 
+## Working preferences
+- Toda palavra ou expressão em inglês que o usuário pesquisar (mesmo solta, como "proper" ou "fourish"): explique
+  e adicione à aba "Palavras consultadas" de https://claude.ai/artifact/HLiypxoPnimJAt8fk3GLa2, com IPA, "soa como",
+  tradução, frase de exemplo traduzida e áudio. Republique no mesmo link; sem o arquivo local, leia o artefato antes.
+
 ## Se a equipe não estiver carregada nesta sessão
 Se a skill `mapa-de-skills` não estiver disponível, **antes de responder** traga o repositório
 `cesartrebil/pastaclaude`:
