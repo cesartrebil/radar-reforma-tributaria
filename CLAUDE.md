@@ -24,6 +24,9 @@
 - Toda palavra ou expressão em inglês que o usuário pesquisar (mesmo solta, como "proper" ou "fourish"): explique
   e adicione à aba "Palavras consultadas" de https://claude.ai/artifact/HLiypxoPnimJAt8fk3GLa2, com IPA, "soa como",
   tradução, frase de exemplo traduzida e áudio. Republique no mesmo link; sem o arquivo local, leia o artefato antes.
+- Mudou o app de pronúncia? Leve junto ao repositório `cesartrebil/ingles-pronuncia` (`index.html`, depois
+  `node scripts/exportar-dados.js`) e às tabelas `ingles_*` do Supabase (projeto `empresa-especialistas`), para os três
+  ficarem iguais. O Boardroom English Coach fica só no claude.ai.
 
 ## Se a equipe não estiver carregada nesta sessão
 Se a skill `mapa-de-skills` não estiver disponível, **antes de responder** traga o repositório
