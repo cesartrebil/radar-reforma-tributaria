@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14",
+  "atualizadoEm": "2026-12-21",
   "indicadores": [
     {
       "rotulo": "CBS: alíquota de referência 2027",
@@ -13,7 +13,7 @@
     },
     {
       "rotulo": "Imposto Seletivo: início dos efeitos",
-      "situacao": "Comissão mista instalada em 2/12; precisa virar lei até 31/12/2026",
+      "situacao": "Regras no PL 6.155/2026, aprovado pelo Congresso; aguarda sanção",
       "valor": "02/02/2027"
     },
     {
@@ -22,5 +22,5 @@
       "valor": "02/08/2027"
     }
   ],
-  "proximaExecucao": "2026-12-21"
+  "proximaExecucao": "2026-12-28"
 }
