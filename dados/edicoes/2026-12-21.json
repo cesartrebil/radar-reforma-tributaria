@@ -1,0 +1,57 @@
+{
+  "data": "2026-12-21",
+  "itens": [
+    {
+      "fonte": {
+        "nome": "Reforma Tributária (portal)",
+        "url": "https://www.reformatributaria.com/justica/stf-maioria-cbs-janeiro-2027/"
+      },
+      "status": "Imprensa",
+      "tema": "Alíquotas",
+      "texto": "Em 16/12, Toffoli negou as liminares das ADIs 8053 (CNA, CNC e CNT) e 8071 (CNS). O Plenário formou maioria para referendar a decisão em sessão virtual encerrada em 18/12; as fontes divergem sobre o placar. O mérito das ações ainda será julgado.",
+      "titulo": "STF mantém o início da CBS e do IBS em 1/1/2027"
+    },
+    {
+      "fonte": {
+        "nome": "Agência Senado",
+        "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao"
+      },
+      "status": "Oficial",
+      "tema": "Imposto Seletivo",
+      "texto": "O conteúdo da MP 1.399 foi incorporado ao PL 6.155/2026. O Senado aprovou o texto com mudanças e a Câmara confirmou em 11/12; o projeto foi à sanção. A cobrança do Seletivo segue prevista para 2/2/2027.",
+      "titulo": "Regras do Seletivo aprovadas no PL do ajuste fiscal"
+    },
+    {
+      "fonte": {
+        "nome": "Agência Câmara",
+        "url": "https://www.camara.leg.br/noticias/1328149-ajuste-fiscal-aprovado-pela-camara-incorpora-regulamentacao-do-imposto-seletivo"
+      },
+      "status": "A confirmar",
+      "tema": "Imposto Seletivo",
+      "texto": "Não encontramos a lei sancionada e publicada até 21/12.",
+      "titulo": "Sanção do PL 6.155/2026 ainda não localizada"
+    },
+    {
+      "fonte": {
+        "nome": "Receita Federal",
+        "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027"
+      },
+      "status": "Oficial",
+      "tema": "Regulamentação",
+      "texto": "O Ato Conjunto RFB/CGIBS nº 15/2026, publicado em edição extra do DOU de 15/12, cria um regime transitório: o contribuinte recolhe um valor estimado no mês seguinte à apuração e tem mais tempo para quitar o saldo definitivo, conferir dados e apropriar créditos.",
+      "titulo": "Mais prazo para pagar o saldo de CBS e IBS de 2027"
+    },
+    {
+      "fonte": {
+        "nome": "Receita Federal",
+        "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos"
+      },
+      "status": "Oficial",
+      "tema": "Regulamentação",
+      "texto": "O Ato Conjunto RFB/CGIBS nº 12/2026 reúne as regras de emissão, substituição, cancelamento e eventos dos documentos fiscais eletrônicos da CBS e do IBS.",
+      "titulo": "Regras dos documentos fiscais consolidadas"
+    }
+  ],
+  "resumo": "O ministro Dias Toffoli negou adiar a cobrança da CBS e do IBS, e o Plenário do STF formou maioria para manter a decisão. O Congresso aprovou o PL do ajuste fiscal com as regras do Imposto Seletivo, que aguarda sanção. Receita e Comitê Gestor ampliaram o prazo para pagar o saldo de CBS e IBS de 2027.",
+  "titulo": "STF mantém CBS e IBS em 1/1/2027; regras do Seletivo vão à sanção"
+}
