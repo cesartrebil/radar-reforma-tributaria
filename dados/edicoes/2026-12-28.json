@@ -1,0 +1,47 @@
+{
+  "data": "2026-12-28",
+  "itens": [
+    {
+      "fonte": {
+        "nome": "Ministério da Fazenda (comunicado RFB/CGIBS)",
+        "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
+      },
+      "status": "Oficial",
+      "tema": "Alíquotas",
+      "texto": "Comunicado da Receita e do Comitê Gestor de 23/12: por acordo judicial homologado pelo relator no STF (sujeito a referendo do Plenário), o início 'definitivo e improrrogável' da cobrança passa a 1/3/2027. Até 28/2/2027 continuam PIS/Cofins, IPI e IOF-Seguros, com as mesmas obrigações e escriturações de hoje.",
+      "titulo": "CBS, IBS e Seletivo começam em 1/3/2027"
+    },
+    {
+      "fonte": {
+        "nome": "Ministério da Fazenda (comunicado RFB/CGIBS)",
+        "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
+      },
+      "status": "Oficial",
+      "tema": "Regulamentação",
+      "texto": "As empresas mantêm o cronograma de documentos fiscais (Atos Conjuntos 4, 7 e 27/2026). A partir de 1/1/2027 o destaque usa as alíquotas reais (CBS 10,4% e IBS 0,1%), mas sem cobrança até 28/2. O Programa de Conformidade, sem punição por erros, vai até 28/2/2027. O Simples Nacional 'puro' não precisa destacar CBS e IBS até lá.",
+      "titulo": "Notas fiscais: destaque segue em teste até 28/2"
+    },
+    {
+      "fonte": {
+        "nome": "Ministério da Fazenda (comunicado RFB/CGIBS)",
+        "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
+      },
+      "status": "Oficial",
+      "tema": "Imposto Seletivo",
+      "texto": "Até lá, vale apenas o IPI, com destaque e recolhimento como hoje.",
+      "titulo": "Destaque do Seletivo só a partir de 1/3/2027"
+    },
+    {
+      "fonte": {
+        "nome": "Congresso em Foco",
+        "url": "https://www.congressoemfoco.com.br/noticia/132534/governo-sanciona-integralmente-projeto-de-lei-do-ajuste-fiscal"
+      },
+      "status": "Imprensa",
+      "tema": "Imposto Seletivo",
+      "texto": "O PL 6.155/2026, que incorporou as regras da MP 1.399, foi sancionado pelo presidente em exercício e publicado no Diário Oficial de 16/12. Correção: na edição de 21/12 informamos que a sanção não havia sido localizada.",
+      "titulo": "Lei do ajuste fiscal sancionada sem vetos"
+    }
+  ],
+  "resumo": "Um acordo entre União, Comitê Gestor do IBS e confederações, homologado no STF, adiou para 1/3/2027 o início da cobrança dos novos tributos. Janeiro e fevereiro seguem com PIS/Cofins, IPI e IOF-Seguros. A lei do ajuste fiscal, com as regras do Imposto Seletivo, foi sancionada sem vetos em 16/12.",
+  "titulo": "Início da CBS, do IBS e do Seletivo adiado para 1/3/2027"
+}

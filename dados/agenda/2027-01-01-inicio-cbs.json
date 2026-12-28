@@ -1,11 +1,11 @@
 {
   "data": "2027-01-01",
-  "detalhe": "Fim de PIS e Cofins. O STF manteve a data (decisão de Toffoli em 16/12, com maioria do Plenário em 18/12).",
+  "detalhe": "Adiado para 1/3/2027 por acordo homologado no STF. Até 28/2 seguem PIS e Cofins; o destaque nas notas continua como teste.",
   "fonte": {
-    "nome": "Reforma Tributária (portal)",
-    "url": "https://www.reformatributaria.com/justica/stf-maioria-cbs-janeiro-2027/"
+    "nome": "Ministério da Fazenda (comunicado RFB/CGIBS)",
+    "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
   },
-  "status": "Confirmado",
+  "status": "Adiado",
   "tema": "Alíquotas",
-  "titulo": "Início da CBS e do IBS de teste"
+  "titulo": "Início da CBS e do IBS (data original)"
 }

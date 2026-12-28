@@ -1,11 +1,11 @@
 {
   "data": "2027-02-02",
-  "detalhe": "MP 1.399/2026; depende da conversão em lei até 31/12/2026.",
+  "detalhe": "Adiado para 1/3/2027; até lá vale só o IPI.",
   "fonte": {
-    "nome": "Câmara dos Deputados",
-    "url": "https://www2.camara.leg.br/legin/fed/medpro/2026/medidaprovisoria-1399-4-novembro-2026-800091-publicacaooriginal-181743-pe.html"
+    "nome": "Ministério da Fazenda (comunicado RFB/CGIBS)",
+    "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
   },
-  "status": "Confirmado",
+  "status": "Adiado",
   "tema": "Imposto Seletivo",
   "titulo": "Início dos efeitos do Imposto Seletivo"
 }
