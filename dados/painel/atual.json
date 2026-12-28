@@ -1,9 +1,9 @@
 {
-  "atualizadoEm": "2026-12-21",
+  "atualizadoEm": "2026-12-28",
   "indicadores": [
     {
       "rotulo": "CBS: alíquota de referência 2027",
-      "situacao": "Resolução do Senado nº 61/2026 (DOU de 11/12); o TCU calculou 11,3%",
+      "situacao": "Resolução do Senado 61/2026; cobrança começa em 1/3/2027 (10,4% na nota em 2027)",
       "valor": "10,5%"
     },
     {
@@ -13,8 +13,8 @@
     },
     {
       "rotulo": "Imposto Seletivo: início dos efeitos",
-      "situacao": "Regras no PL 6.155/2026, aprovado pelo Congresso; aguarda sanção",
-      "valor": "02/02/2027"
+      "situacao": "Lei sancionada em 16/12; início adiado por acordo no STF",
+      "valor": "01/03/2027"
     },
     {
       "rotulo": "Split payment: disponibilidade geral",
@@ -22,5 +22,5 @@
       "valor": "02/08/2027"
     }
   ],
-  "proximaExecucao": "2026-12-28"
+  "proximaExecucao": "2027-01-04"
 }
