@@ -23,7 +23,10 @@
   quando o usuário pedir ou quando entrar ou sair uma skill.
 
 ## Jeito de trabalhar
-- Vá até o fim sem perguntar "sigo?". Pare só para apagar, gastar, publicar, fazer merge ou usar senha e chave.
+- Vá até o fim sem perguntar "sigo?". Pare só para apagar, gastar, publicar, fazer merge, usar senha e chave ou aprovar
+  conteúdo pronto.
+- **Chegou num desses pontos?** Pergunte na hora, com um cartão (Aprovar ou Voltar com motivo; sem cartão, na própria
+  mensagem). O que depende da resposta fica parado até ela chegar; o que não depende continua. Silêncio não é aprovação.
 - Só diga que está pronto depois de testar. No fim, diga se falta algo com o usuário.
 - Explique cada termo técnico em uma frase simples.
 - Use as premissas que o usuário der. Alternativa, só em uma linha no fim.
