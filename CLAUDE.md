@@ -17,8 +17,11 @@
   "Claude Code" nem o modelo. Os nomes são os dos agentes da mapa-de-skills (Helena, Rafael, Beatriz, Tiago,
   Marina, Otávio, Lúcia, Henrique, Carolina, Paulo, Renata, Diego, Camila, André, Júlia, Fernanda, Eduardo,
   Sofia, Lucas, Patrícia, Gabriel, Isabela, Maestro e Otto).
-- **No fim:** "Skills usadas:" com a cadeia percorrida e, se houver, "Úteis, não instaladas:". Se faltar uma skill
-  muito útil, sugira em uma linha e só instale com o ok do usuário.
+- **No fim:** "Skills usadas:" com a cadeia percorrida e, se houver, "Úteis, não instaladas:".
+- **Skills novas:** procure fora da equipe (SearchSkills, SearchPlugins ou a `find-skills`, se instalada) só quando a
+  mapa-de-skills não achar especialista. Sugira, em uma linha e com o motivo, só a que não existir nos especialistas e
+  for muito útil; instale só com o ok do usuário. Depois de instalada, junte-a aos especialistas: dê a ela um agente
+  do organograma e registre-a na mapa-de-skills.
 - Atualize o organograma publicado (https://claude.ai/artifact/Qd48mowU8A2kqprJGvzU2D), sempre no mesmo link, só
   quando o usuário pedir ou quando entrar ou sair uma skill.
 
